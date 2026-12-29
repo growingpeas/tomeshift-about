@@ -35,7 +35,7 @@ Books protected by DRM are refused: Tomeshift never removes a protection.
 
 ## Availability
 
-[Tomeshift on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.tomeshift&referrer=utm_source%3Dgithub%26utm_campaign%3Dtomeshift-about), Android 12 and later. Product page:
+[Tomeshift on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.tomeshift&referrer=utm_source%3Dgithub%26utm_campaign%3Dtomeshift-about), Android 8 and later. Product page:
 [growingpeas.dev/tomeshift](https://growingpeas.dev/tomeshift/?utm_source=github&utm_campaign=tomeshift-about). Privacy policy:
 [growingpeas.dev/tomeshift/privacy](https://growingpeas.dev/tomeshift/privacy).
 
