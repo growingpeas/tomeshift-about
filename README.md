@@ -1,6 +1,6 @@
 # Tomeshift
 
-**Convert ebooks between EPUB, FB2, MOBI, AZW3 and TXT on your phone, offline.**
+**Convert PDF, MOBI and AZW3 to EPUB, or EPUB to MOBI and PDF, on your phone, offline.**
 
 Convert an ebook to the format your reader needs, right on your phone. Nothing is uploaded: your books never leave your phone.
 
@@ -8,8 +8,9 @@ Unlike converters that send your book to a server and show ads, Tomeshift does t
 
 ## What it does
 
+- Turns a PDF into a real ebook: paragraphs, chapters and pictures rebuilt from the printed lines. Scanned pages are refused, and complex tables may come out wrong
 - Reads EPUB 2 and 3, FB2 (also zipped), MOBI, AZW3 and plain text
-- Writes EPUB 3, FB2 and plain text
+- Writes EPUB 3, MOBI, PDF, FB2 and plain text
 - Keeps the title, author, cover, chapters and pictures
 - Splits one-file books into real chapters, so your reader shows a table of contents
 - Opens books from your file manager, from "Open with" or from "Share"
